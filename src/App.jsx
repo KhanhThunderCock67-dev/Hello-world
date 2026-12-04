@@ -58,6 +58,7 @@ const FEATURES = [
 ]
 
 const STEP_OPTIONS = [1, 5, 10]
+const ICONS_PATH = `${import.meta.env.BASE_URL}icons.svg`
 
 function App() {
   const [count, setCount] = useState(0)
@@ -322,7 +323,7 @@ function App() {
               <div className="resource-panel">
                 <div className="panel-header">
                   <svg className="panel-icon" role="presentation" aria-hidden="true">
-                    <use href="/icons.svg#documentation-icon"></use>
+                    <use href={`${ICONS_PATH}#documentation-icon`}></use>
                   </svg>
                   <div>
                     <h3>Tài liệu chính thức</h3>
@@ -360,7 +361,7 @@ function App() {
               <div className="resource-panel">
                 <div className="panel-header">
                   <svg className="panel-icon" role="presentation" aria-hidden="true">
-                    <use href="/icons.svg#social-icon"></use>
+                    <use href={`${ICONS_PATH}#social-icon`}></use>
                   </svg>
                   <div>
                     <h3>Kết nối cộng đồng</h3>
@@ -375,7 +376,7 @@ function App() {
                     className="resource-link"
                   >
                     <svg className="social-svg" role="presentation" aria-hidden="true">
-                      <use href="/icons.svg#github-icon"></use>
+                      <use href={`${ICONS_PATH}#github-icon`}></use>
                     </svg>
                     <span>GitHub</span>
                   </a>
@@ -386,7 +387,7 @@ function App() {
                     className="resource-link"
                   >
                     <svg className="social-svg" role="presentation" aria-hidden="true">
-                      <use href="/icons.svg#discord-icon"></use>
+                      <use href={`${ICONS_PATH}#discord-icon`}></use>
                     </svg>
                     <span>Discord</span>
                   </a>
@@ -397,7 +398,7 @@ function App() {
                     className="resource-link"
                   >
                     <svg className="social-svg" role="presentation" aria-hidden="true">
-                      <use href="/icons.svg#x-icon"></use>
+                      <use href={`${ICONS_PATH}#x-icon`}></use>
                     </svg>
                     <span>X.com</span>
                   </a>
@@ -408,7 +409,7 @@ function App() {
                     className="resource-link"
                   >
                     <svg className="social-svg" role="presentation" aria-hidden="true">
-                      <use href="/icons.svg#bluesky-icon"></use>
+                      <use href={`${ICONS_PATH}#bluesky-icon`}></use>
                     </svg>
                     <span>Bluesky</span>
                   </a>
